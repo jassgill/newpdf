@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PDF Mantra | Your Free All-in-One PDF Editor</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="PDF Mantra offers a complete suite of free tools for all your PDF needs. Merge, split, compress, convert, rotate, edit, and sign PDFs with our easy-to-use online editor." />
+    <meta name="keywords" content="PDF, PDF editor, merge PDF, split PDF, compress PDF, convert PDF, Word to PDF, JPG to PDF, PDF to Word, rotate PDF, unlock PDF, sign PDF, edit PDF free, PDF tools, PDF/A, OCR PDF, secure PDF, combine PDF" />
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* Custom scrollbar for better aesthetics */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #f1f5f9; /* slate-100 */
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #94a3b8; /* slate-400 */
+        border-radius: 10px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #64748b; /* slate-500 */
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-[#f5f5fa] antialiased">
+    <div id="root"></div>
+    <!-- PDF.js library for rendering PDFs in the browser -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+    <script>
+      // Configure the worker for pdf.js to improve performance
+      if (typeof pdfjsLib !== 'undefined') {
+        pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.worker.min.js';
+      }
+    </script>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
